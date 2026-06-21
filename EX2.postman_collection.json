@@ -1,0 +1,714 @@
+{
+  "info": {
+    "_postman_id": "126baec5-c764-4e6f-97cf-06104b8b0148",
+    "name": "EX2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "44840284",
+    "_collection_link": "https://go.postman.co/collection/44840284-126baec5-c764-4e6f-97cf-06104b8b0148?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "USER",
+      "item": [
+        {
+          "name": "USER ALL",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{TOKEN_ADMIN}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer [ADMIN_TOKEN]"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/users",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "USER by ID",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{TOKEN_ADMIN}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/users/6a37fa7c70864db8716dde89",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "users",
+                "6a37fa7c70864db8716dde89"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "USER POST",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{TOKEN_ADMIN}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer [ADMIN_TOKEN]"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "type": "text",
+                  "key": "username",
+                  "value": "newadmin"
+                },
+                {
+                  "type": "text",
+                  "key": "password",
+                  "value": "password123"
+                },
+                {
+                  "type": "text",
+                  "key": "firstName",
+                  "value": "New"
+                },
+                {
+                  "type": "text",
+                  "key": "lastName",
+                  "value": "Admin"
+                },
+                {
+                  "type": "text",
+                  "key": "gender",
+                  "value": "Female"
+                },
+                {
+                  "type": "text",
+                  "key": "age",
+                  "value": "30"
+                },
+                {
+                  "type": "text",
+                  "key": "role",
+                  "value": "admin"
+                },
+                {
+                  "key": "image",
+                  "type": "file",
+                  "uuid": "1738ebf7-9742-49ca-81a8-8e289e4f6451",
+                  "src": "postman-cloud:///1f16d7e0-930b-4550-95e2-42c2889ca15a"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:3000/users",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "USER PUT",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{TOKEN_ADMIN}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer [ADMIN_TOKEN]"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "type": "text",
+                  "key": "role",
+                  "value": "user"
+                },
+                {
+                  "key": "password",
+                  "value": "123456789",
+                  "type": "text",
+                  "uuid": "8881d8db-8af7-46dc-915e-60e715fb1024"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:3000/users/6a37fc1a70864db8716dde8a",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "users",
+                "6a37fc1a70864db8716dde8a"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "USER DELETE",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "11",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"New User\",\r\n  \"email\": \"newuser@example.com\",\r\n  \"password\": \"password123\",\r\n  \"role\": \"user\"\r\n}\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/users/6a37edb820d7121e26f92d2b",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "users",
+                "6a37edb820d7121e26f92d2b"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "PRODUCT",
+      "item": [
+        {
+          "name": "PRODUCT ALL",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/products",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "products"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PRODUCT by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/products/[PRODUCT_ID]",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "products",
+                "[PRODUCT_ID]"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PRODUCT POST by Admin",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{TOKEN_ADMIN}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer [ADMIN_TOKEN]"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "type": "text",
+                  "key": "nameProduct",
+                  "value": "iPhone 15"
+                },
+                {
+                  "type": "text",
+                  "key": "description",
+                  "value": "Apple Smartphone 128GB"
+                },
+                {
+                  "type": "text",
+                  "key": "price",
+                  "value": "32000"
+                },
+                {
+                  "type": "text",
+                  "key": "amount",
+                  "value": "10"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:3000/products",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "products"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PRODUCT PUT by Admin",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer [ADMIN_TOKEN]"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "type": "text",
+                  "key": "price",
+                  "value": "31000"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:3000/products/[PRODUCT_ID]",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "products",
+                "[PRODUCT_ID]"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PRODUCT DELETE by Admin",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer [ADMIN_TOKEN]"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/products/[PRODUCT_ID]",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "products",
+                "[PRODUCT_ID]"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "ORDER",
+      "item": [
+        {
+          "name": "ORDER PUT",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"status\":\"success\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/orders/6a37f425b69900f9e048c599",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "orders",
+                "6a37f425b69900f9e048c599"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "ORDER ALL",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{TOKEN_ADMIN}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer [USER_TOKEN_OR_ADMIN_TOKEN]"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/orders",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "orders"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "ORDER by ID",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{TOKEN_ADMIN}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer [USER_TOKEN_OR_ADMIN_TOKEN]"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/orders/6a37fd2170864db8716dde8c",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "orders",
+                "6a37fd2170864db8716dde8c"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "ORDER DELETE",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{TOKEN_ADMIN}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer [ADMIN_TOKEN]"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/orders/6a37fcad70864db8716dde8b",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "orders",
+                "6a37fcad70864db8716dde8b"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "ORDER POST",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{TOKEN_ADMIN}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer [USER_TOKEN_OR_ADMIN_TOKEN]"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"items\": [{\"productId\": \"6a37fcad70864db8716dde8b\", \"amount\": 2}]}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/orders",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "orders"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"username\":\"newadmin\", \"password\":\"123456789\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "login"
+          ],
+          "query": [
+            {
+              "key": "email",
+              "value": "somchai@example.com",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "password",
+              "value": "password123",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Register",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "type": "text",
+              "key": "username",
+              "value": "james"
+            },
+            {
+              "type": "text",
+              "key": "password",
+              "value": "123456789"
+            },
+            {
+              "type": "text",
+              "key": "firstName",
+              "value": "Krisanapong"
+            },
+            {
+              "type": "text",
+              "key": "lastName",
+              "value": "Jaruenjanporn"
+            },
+            {
+              "type": "text",
+              "key": "gender",
+              "value": "Male"
+            },
+            {
+              "type": "text",
+              "key": "age",
+              "value": "24"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "register"
+          ],
+          "query": [
+            {
+              "key": "email",
+              "value": "somchai@example.com",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "password",
+              "value": "password123",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
