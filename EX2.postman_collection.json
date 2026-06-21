@@ -310,22 +310,22 @@
                 {
                   "type": "text",
                   "key": "nameProduct",
-                  "value": "iPhone 15"
+                  "value": "มาม่าต้มยำ"
                 },
                 {
                   "type": "text",
                   "key": "description",
-                  "value": "Apple Smartphone 128GB"
+                  "value": "Mama"
                 },
                 {
                   "type": "text",
                   "key": "price",
-                  "value": "32000"
+                  "value": "7"
                 },
                 {
                   "type": "text",
                   "key": "amount",
-                  "value": "10"
+                  "value": "3000"
                 }
               ]
             },
@@ -572,7 +572,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\"items\": [{\"productId\": \"6a37fcad70864db8716dde8b\", \"amount\": 2}]}",
+              "raw": "{\r\n  \"items\": [\r\n    {\r\n      \"productId\": \"6a37fcad70864db8716dde8b\", \r\n      \"amount\": 2 \r\n    },\r\n    {\r\n      \"productId\": \"6a380338a9d767aa53cfa783\", \r\n      \"amount\": 30 \r\n    }\r\n  ]\r\n}\r\n",
               "options": {
                 "raw": {
                   "language": "json"

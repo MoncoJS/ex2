@@ -5,7 +5,7 @@ var productModel = require("../models/product.model");
 const { isAuth, isAdmin } = require("../middleware/auth");
 
 // CREATE order
-router.post("/", async function(req, res, next) {
+router.post("/", isAuth, async function(req, res, next) {
     try {
         let { items } = req.body;
         // items should be an array: [{ productId, amount }]
@@ -81,7 +81,7 @@ router.get("/", isAuth , async function(req, res, next) {
 });
 
 // GET order by ID
-router.get("/:id", async function(req, res, next) {
+router.get("/:id", isAuth, async function(req, res, next) {
     try {
         let { id } = req.params;
         let order = await orderModel.findById(id)
@@ -108,7 +108,7 @@ router.get("/:id", async function(req, res, next) {
 });
 
 // UPDATE order status (Admin only)
-router.put("/:id", async function(req, res, next) {
+router.put("/:id", isAuth , async function(req, res, next) {
     try {
         let { id } = req.params;
         let { status } = req.body;
@@ -124,7 +124,7 @@ router.put("/:id", async function(req, res, next) {
 });
 
 // DELETE order (Admin only)
-router.delete("/:id", async function(req, res, next) {
+router.delete("/:id", isAuth, async function(req, res, next) {
     try {
         let { id } = req.params;
         let order = await orderModel.findByIdAndDelete(id);
